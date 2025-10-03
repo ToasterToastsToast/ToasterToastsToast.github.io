@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赞美烤面包机</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+      color: #333;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.2em;
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    p {
+      max-width: 600px;
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff8c42; }
+      to   { text-shadow: 0 0 20px #ff5722, 0 0 30px #ffa500; }
+    }
+
+    .toaster {
+      margin-top: 40px;
+      width: 150px;
+      height: 120px;
+      background: #ddd;
+      border-radius: 20px;
+      position: relative;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .toaster::before {
+      content: "";
+      position: absolute;
+      top: -40px;
+      left: 20px;
+      width: 40px;
+      height: 40px;
+      background: #f4a460;
+      border-radius: 5px;
+      box-shadow: 70px 0 #f4a460;
+    }
+
+    .slot {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 110px;
+      height: 20px;
+      background: #999;
+      border-radius: 5px;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+  </style>
+</head>
+<body>
+  <h1>致敬烤面包机</h1>
+  <p>
+    它谦逊，却伟大。每天清晨，它将冰冷的面包化作金黄酥脆的奇迹。  
+    它的轻轻“叮”声，不只是早餐的开始，更是希望与温暖的号角。  
+    若没有烤面包机，世上的早晨将失去一半的光辉。
+  </p>
+  <div class="toaster">
+    <div class="slot"></div>
+  </div>
+</body>
+</html>
